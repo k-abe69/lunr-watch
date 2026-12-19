@@ -1,37 +1,37 @@
 {
  "sources": {
   "astrobotic_news": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "firefly_news": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "gnews_im": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "gnews_lanteris": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "im_ir": {
    "last_success": "2026-12-18T01:30:22Z"
   },
   "ispace_news": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "nasa_news": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "sec_edgar": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "spacenews_all": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "spacenews_im": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   },
   "usaspending": {
-   "last_success": "2026-12-18T01:30:22Z"
+   "last_success": "2026-12-19T01:21:42Z"
   }
  }
 }
